@@ -1,0 +1,32 @@
+<html><head><title>Data Observability</title></head><body style="font-family:sans-serif">
+    <h1>Data Observability &amp; Pipeline Reliability</h1><p>14 synthetic daily batches · 70 checks · 67 passed · 3 failed (injected incidents: day-12 volume drop, day-13 nulls + duplicates)</p>
+    <h2>Failed checks</h2><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>check</th>
+      <th>value</th>
+      <th>passed</th>
+      <th>day</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>row_count_vs_baseline</td>
+      <td>0.42</td>
+      <td>False</td>
+      <td>12</td>
+    </tr>
+    <tr>
+      <td>region_null_rate</td>
+      <td>0.186</td>
+      <td>False</td>
+      <td>13</td>
+    </tr>
+    <tr>
+      <td>duplicate_keys</td>
+      <td>25</td>
+      <td>False</td>
+      <td>13</td>
+    </tr>
+  </tbody>
+</table></body></html>
